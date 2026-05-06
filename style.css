@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* NAV */
+.nav-custom {
+    background: linear-gradient(to right, #343a40, #212529);
+    padding: 15px;
+}
+
+.nav-custom a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-custom a:hover {
+    color: #ffc107;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: url("https://via.placeholder.com/1200x600") center/cover no-repeat;
+}
+
+/* KÁRTYA HOVER */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* GOMB */
+.btn {
+    border-radius: 20px;
+}
+
+/* KÉP */
+img {
+    border-radius: 10px;
+}
